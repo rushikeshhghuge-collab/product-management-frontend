@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-void text-bone font-body;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  @apply font-display uppercase tracking-wide;
+}
+
+::selection {
+  @apply bg-signal-500 text-white;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 px-4 py-2 font-medium text-sm tracking-wide transition-all duration-150 disabled:opacity-40 disabled:cursor-not-allowed;
+}
+.btn-primary {
+  @apply btn bg-signal-500 text-white hover:bg-signal-600 hover:shadow-glow;
+}
+.btn-outline {
+  @apply btn border border-line text-bone hover:border-signal-500 hover:text-signal-400;
+}
+.btn-danger {
+  @apply btn bg-transparent border border-signal-700 text-signal-400 hover:bg-signal-900;
+}
+
+.input {
+  @apply w-full px-3 py-2 bg-void border border-line text-bone placeholder:text-ash/60 focus:outline-none focus:border-signal-500 focus:shadow-glow text-sm transition-all;
+}
+.label {
+  @apply block text-xs font-semibold text-ash uppercase tracking-widest mb-1.5;
+}
+.card {
+  @apply bg-surface border border-line;
+}
+
+.accent-bar {
+  @apply relative before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] before:bg-signal-500;
+}
+
+.data-figure {
+  @apply font-mono tabular-nums;
+}
